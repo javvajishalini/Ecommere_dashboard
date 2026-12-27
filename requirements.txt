@@ -1,0 +1,12 @@
+# Core data manipulation and validation
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.2
+
+# PostgreSQL connectivity
+psycopg2-binary>=2.9.9
+SQLAlchemy>=2.0.30
+python-dotenv>=1.0.1
+
+# Optional: Kaggle CLI for automated dataset download
+kaggle>=1.6.14

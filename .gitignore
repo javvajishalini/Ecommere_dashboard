@@ -1,0 +1,31 @@
+# Environment and secrets
+.env
+*.env.local
+kaggle.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Raw & cleaned datasets (large CSVs should not be pushed to GitHub)
+dataset/*.csv
+dataset/*.zip
+cleaned_data/*.csv
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# Power BI temporary files
+powerbi/*.tmp
+powerbi/*.pbix.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
